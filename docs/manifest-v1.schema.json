@@ -1,0 +1,143 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,48}$"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[\\p{L}\\p{Nd} _-]{1,60}$"
+    },
+    "author": {
+      "type": "string",
+      "pattern": "^[\\p{L}\\p{Nd} _-]{1,60}$"
+    },
+    "base": {
+      "enum": [
+        "light",
+        "dark"
+      ]
+    },
+    "colors": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "foreground": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "onAccent": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      },
+      "required": [
+        "background",
+        "foreground",
+        "accent",
+        "onAccent"
+      ]
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "navigation": {
+          "enum": [
+            "top",
+            "side",
+            "auto"
+          ]
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "preview",
+              "controls",
+              "keyboard",
+              "stats"
+            ]
+          },
+          "uniqueItems": true,
+          "allOf": [
+            {
+              "contains": {
+                "const": "controls"
+              }
+            },
+            {
+              "contains": {
+                "const": "preview"
+              }
+            }
+          ]
+        }
+      },
+      "required": [
+        "navigation",
+        "blocks"
+      ]
+    },
+    "components": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "switches": {
+          "enum": [
+            "round",
+            "square"
+          ]
+        },
+        "mascot": {
+          "enum": [
+            "ink",
+            "accent"
+          ]
+        },
+        "motion": {
+          "enum": [
+            "normal",
+            "reduced"
+          ]
+        },
+        "keycaps": {
+          "enum": [
+            "flat",
+            "raised"
+          ]
+        }
+      },
+      "required": [
+        "switches",
+        "mascot",
+        "motion",
+        "keycaps"
+      ]
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "author",
+    "base",
+    "colors",
+    "layout",
+    "components"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

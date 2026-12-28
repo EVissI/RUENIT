@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RUENIT.csproj" />
+  </Folder>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Note/Note.csproj" />
+  <Project Path="Pad/Pad.csproj" />
+</Solution>

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ink-paper",
+  "name": "Чернила",
+  "author": "RUENIT",
+  "base": "light",
+  "colors": {"background":"#FFF8EC","foreground":"#191714","accent":"#A82018","onAccent":"#FFFFFF"},
+  "layout": {"navigation":"top","blocks":["preview","controls","keyboard"]},
+  "components": {"switches":"square","keycaps":"flat","mascot":"ink","motion":"reduced"}
+}

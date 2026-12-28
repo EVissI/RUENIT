@@ -1,0 +1,22 @@
+[
+  {"rule":"layout","input":"ghbdtn ","expected":"привет "},
+  {"rule":"layout","input":"Ghbdtn!","expected":"Привет!"},
+  {"rule":"layout","input":"руддщ ","expected":"hello "},
+  {"rule":"layout","input":"Руддщ ","expected":"Hello "},
+  {"rule":"spelling","input":"првиет ","expected":"привет "},
+  {"rule":"spelling","input":"helllo ","expected":"hello "},
+  {"rule":"case","input":"Готово. привет ","expected":"Готово. Привет "},
+  {"rule":"punctuation","input":"да,конечно ","expected":"да, конечно "},
+  {"rule":"punctuation","input":"я думаю что ","expected":"я думаю, что "},
+  {"rule":"punctuation","input":"да , конечно ","expected":"да, конечно "},
+  {"rule":"punctuation","input":"3,14 ","expected":"3,14 "},
+  {"rule":"all","input":"https://example.org/ghbdtn ","expected":"https://example.org/ghbdtn "},
+  {"rule":"all","input":"user_name@domain.test ","expected":"user_name@domain.test "},
+  {"rule":"all","input":"v1.2.3 ","expected":"v1.2.3 "},
+  {"rule":"all","input":"C:\\Temp\\ghbdtn.txt ","expected":"C:\\Temp\\ghbdtn.txt "},
+  {"rule":"all","input":"щас ","never":["щас"],"expected":"щас "},
+  {"rule":"all","input":"ghbdtn ","paused":true,"expected":"ghbdtn "},
+  {"rule":"all","input":"ghbdtn ","field":"password","expected":"ghbdtn "},
+  {"rule":"all","input":"ghbdtn ","field":"unknown","expected":"ghbdtn "},
+  {"rule":"all","input":"ghbdtn ","focusChanged":true,"expected":"ghbdtn "}
+]

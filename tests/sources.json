@@ -1,0 +1,44 @@
+{
+  "rus.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/rus/rus_sentences_CC0.tsv.bz2",
+    "sha256": "4ad09c5a2e111966483264a45a9f674bb04a652e887a5fc2c1dfe03ce2f22f56",
+    "license": "CC0 1.0",
+    "source": "https://tatoeba.org/en/downloads"
+  },
+  "rus.tsv": {
+    "url": "https://raw.githubusercontent.com/unimorph/rus/master/rus",
+    "sha256": "6c13f849fc12844b23f46e70a02a45a2f537e60c62c8ffd8798bdff3991dc880",
+    "license": "CC BY-SA 3.0",
+    "source": "https://github.com/unimorph/rus"
+  },
+  "eng.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+    "sha256": "5f618742ccf2485934b2f56573d6b4f61bc7a6ccc6e87e0c12ddb6a47f554cfa",
+    "license": "CC0 1.0",
+    "source": "https://tatoeba.org/en/downloads"
+  },
+  "eng.tsv": {
+    "url": "https://raw.githubusercontent.com/unimorph/eng/master/eng",
+    "sha256": "20a191cefdc7cad6fa74b00f49d6f658684f17b14541aae372e5a3d5a8c15c67",
+    "license": "CC BY-SA 3.0",
+    "source": "https://github.com/unimorph/eng"
+  },
+  "ru_gsd.conllu": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-GSD/master/ru_gsd-ud-train.conllu",
+    "sha256": "f434e52cdc24a154df0de850b86ea0fc829d51f11d33211fa09753d3e3a35584",
+    "license": "CC BY-SA 4.0 annotations, underlying content subject to separate rights",
+    "source": "https://github.com/UniversalDependencies/UD_Russian-GSD"
+  },
+  "en_ewt.conllu": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_English-EWT/master/en_ewt-ud-train.conllu",
+    "sha256": "fa6b2c9fc048273ee52f9609bcdc5880df366b6b72847e01a353259ea78c2a37",
+    "license": "CC BY-SA 4.0 annotations, underlying content subject to separate rights",
+    "source": "https://github.com/UniversalDependencies/UD_English-EWT"
+  },
+  "pymorphy3_dicts_ru-2.4.417150.4580142-py2.py3-none-any.whl": {
+    "url": "https://files.pythonhosted.org/packages/b0/67/469e9e52d046863f5959928794d3067d455a77f580bf4a662630a43eb426/pymorphy3_dicts_ru-2.4.417150.4580142-py2.py3-none-any.whl",
+    "sha256": "718bac64c73c10c16073a199402657283d9b64c04188b694f6d3e9b0d85440f4",
+    "license": "CC BY-SA 3.0 data, MIT code",
+    "source": "https://pypi.org/project/pymorphy3-dicts-ru/2.4.417150.4580142/"
+  }
+}

@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup><OutputType>Exe</OutputType><ProductDir Condition="'$(ProductDir)'==''">../../src/bin/Release/net10.0-windows</ProductDir></PropertyGroup>
+ <ItemGroup><Reference Include="RUENIT"><HintPath>$(ProductDir)/RUENIT.dll</HintPath></Reference>
+ <Reference Include="Core"><HintPath>$(ProductDir)/Core.dll</HintPath></Reference>
+ <Content Include="$(ProductDir)/data/*.txt;$(ProductDir)/data/*.bin" Link="data/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest"/></ItemGroup>
+</Project>

@@ -1,0 +1,235 @@
+всем привет как дела
+привет как дела
+как у тебя дела
+как у вас дела
+как твои дела
+у меня всё хорошо
+всё будет хорошо
+я уже дома
+я уже домой иду
+я иду домой
+я еду домой
+я сейчас дома
+я скоро буду
+я скоро буду дома
+я буду через час
+я хочу спать
+я хочу есть
+я хочу пить
+я хочу домой
+я хочу сказать
+я хочу написать сообщение
+я хочу проверить текст
+я не знаю
+я не могу
+я не понимаю
+я не хочу
+я не знаю что делать
+я думаю что
+я тебя люблю
+я тебя жду
+я тебя понял
+ты где сейчас
+ты уже дома
+что ты делаешь
+что мне делать
+что мне сказать
+что нужно сделать
+как это работает
+почему не работает
+почему не исправляет
+я сейчас работаю
+мы сейчас работаем
+они сейчас работают
+я сейчас пишу
+они сейчас пишут
+она сейчас пишет
+он сейчас пишет
+мы сейчас пишем
+ты сейчас пишешь
+он уже дома
+мы уже дома
+у меня есть
+у меня нет
+у меня всё
+мне нужна помощь
+мне нужно время
+мне очень нравится
+мне очень нужно
+я очень хочу
+я хочу исправить ошибку
+я пишу сообщение
+я пишу письмо
+я пью кофе
+я пью воду
+я жду ответа
+я жду тебя
+напиши мне пожалуйста
+скажи мне пожалуйста
+помоги мне пожалуйста
+спасибо за помощь
+спасибо за ответ
+большое спасибо
+огромное спасибо
+спасибо большое
+доброе утро
+добрый вечер
+добрый день
+хорошего дня
+хороших выходных
+спокойной ночи
+до скорой встречи
+до свидания
+до завтра
+с днём рождения
+с днем рождения
+с новым годом
+на самом деле
+потому что
+может быть
+в общем
+всё равно
+все равно
+в следующий раз
+на следующей неделе
+в ближайшее время
+в тестовом поле
+на русском языке
+на английском языке
+в этом приложении
+в этом случае
+в этом году
+на моём компьютере
+проверить текст
+исправить ошибки
+переключить раскладку
+сохранить изменения
+открыть файл
+нажать кнопку
+включить звук
+отключить звук
+после обновления приложения
+после установки приложения
+быстрый набор текста
+скорость набора текста
+проверка правописания
+проверка орфографии
+настройки приложения
+я работаю дома
+они работают дома
+у меня болит голова
+всё в порядке
+прямо сейчас
+hello world
+hello there
+hi there
+how are you
+how are things
+how is it going
+how was your day
+what are you doing
+where are you
+i am here
+i am home
+i am working
+i am going home
+i am typing
+i am sorry
+i am looking for
+we are working
+they are working
+he is working
+she is working
+we are going home
+i need help
+i need some help
+i need more time
+i want to sleep
+i want to go home
+i want to know
+i would like to
+i love you
+i miss you
+i think that
+i think so
+i have been
+i have received
+i have to go
+i will be there
+i will call you
+i will send you
+i do not know
+i don't know
+i can help
+can you help
+could you please
+could you help me
+please help me
+please call me
+please let me know
+let me know
+let me check
+let us know
+thank you
+thank you very much
+thank you so much
+thanks for your help
+thanks for the update
+thanks for the information
+thanks a lot
+good morning
+good afternoon
+good evening
+good night
+good luck
+have a nice day
+have a great day
+have a good night
+see you soon
+see you tomorrow
+see you later
+talk to you soon
+see you next week
+happy birthday
+happy new year
+best regards
+in the morning
+in the evening
+at the moment
+on the way
+by the way
+as soon as possible
+a cup of coffee
+a glass of water
+cold beer
+polar bear
+please send the file
+open the file
+save the file
+check the spelling
+correct the spelling
+check the settings
+change the keyboard layout
+the quick brown fox
+the operating system
+the source code
+the next version
+the latest version
+on my computer
+in this application
+in this case
+at the same time
+the first time
+the last time
+the current version
+language model
+keyboard shortcuts
+automatic correction
+typing speed
+spell check
+user interface
+computer science
+software development
+machine learning
+new york
+san francisco

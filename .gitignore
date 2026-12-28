@@ -1,0 +1,9 @@
+.sdk/
+.home/
+artifacts/
+**/bin/
+**/obj/
+*.user
+.nuget/
+vm/
+__pycache__/
